@@ -4,12 +4,14 @@ This is the core header of the library which can be used to map and unmap periph
 
 ## struct peripheral
 
-`typedef struct peripheral {
+```
+typedef struct peripheral {
 	unsigned long v_addr;
 	unsigned int block_size;
 	int mem_fd;
 	void *map;
-} peripheral;`
+} peripheral;
+```
 
 * `v_addr`: This is the virtual address of the peripheral which you want to map
 * `block_size`: The size of the block you want to map
