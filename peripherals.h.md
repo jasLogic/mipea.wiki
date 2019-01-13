@@ -1,4 +1,4 @@
-# bcm2835_peripherals.h
+# peripherals.h
 
 This is the core header of the library which can be used to map and unmap peripherlas directly with the struct `peripheral`.
 
